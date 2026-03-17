@@ -1,0 +1,24 @@
+app:
+  baseUrl: "http://localhost:4200"
+
+register:
+  usernamePrefix: "user"
+  emailDomain: "test.com"
+  password: "Test12345!"
+
+users:
+  userA:
+    username: "test1"
+    email: "test1@test.com"
+    password: "qwerty1"
+
+  userB:
+    username: "test2"
+    email: "test2@test.com"
+    password: "qwerty2"
+
+article:
+  titlePrefix: "Article"
+  description: "Test description"
+  body: "This is a test article body"
+  tagPrefix: "testtag"
